@@ -1,0 +1,13 @@
+gymnasium==0.29.1
+numpy>=1.26
+pygame>=2.5
+stable-baselines3==2.4.0
+sb3-contrib==2.4.0
+torch>=2.2
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.12
+moviepy>=1.0.3
+imageio>=2.34
+opencv-python>=4.10
+rich>=13.7

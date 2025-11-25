@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# TensorBoard logs (optional - comment out if you want to include them)
+reports/tensorboard/
+
+# Large model files (uncomment if you don't want to commit models)
+# models/
+
+# Temporary files
+*.log
+*.tmp
+
+# Evaluation data (optional - can be regenerated)
+# reports/*/evaluations.npz
+
