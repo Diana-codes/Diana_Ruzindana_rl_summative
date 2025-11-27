@@ -99,5 +99,3 @@ Remember to record the rubric video (≤3 min, camera + screen) showcasing: prob
 - Missing display? Set `SDL_VIDEODRIVER=dummy` for headless rendering (scripts already do this).
 - Long training time? Use `--total-steps` to scale down locally, but document full-scale settings in the report.
 - Determinism: pass `--seed` to training scripts for reproducible sweeps.
-
-Good luck with the mission! 🌾🤖
